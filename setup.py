@@ -119,7 +119,7 @@ setup(
     name="aicspylibczi",
     # Do not edit this string manually, always use bumpversion
     # Details in CONTRIBUTING.md
-    version="4.0.1",
+    version="5.0.0",
     author="Jamie Sherman, Paul Watkins",
     author_email="jamies@alleninstitute.org, pwatkins@gmail.com",
     description="A python module and a python extension for Zeiss (CZI/ZISRAW) microscopy files.",
